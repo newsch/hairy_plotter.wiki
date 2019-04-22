@@ -1,0 +1,4 @@
+- [GRBL config gist](https://gist.github.com/newsch/0e5c8a917ba63855b5a3d4d5f262a18d)
+- [`grbl-servo` firmware fork](https://github.com/newsch/grbl-servo-hp/)
+- [GRBL wiki page on compiling](https://github.com/gnea/grbl/wiki/Compiling-Grbl)
+- [script to upload config](https://github.com/newsch/hairy_plotter/blob/master/stream.py)
